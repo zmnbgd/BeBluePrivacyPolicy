@@ -1,8 +1,10 @@
 # Privacy Policy — BeBlue
 
-**Effective Date:** December 1, 2026  
-**Data Controller:** Marko Zivanovic  
-**Privacy Contact:** [beblue.app@icloud.com](mailto:beblue.app@icloud.com)
+**Effective Date:** December 1, 2026
+
+**Data Controller:** Marko Zivanovic
+
+**Privacy Contact:** beblue.app@icloud.com
 
 ## 1. Who We Are
 BeBlue is a hydration tracking app provided by Marko Zivanovic. BeBlue stores your app information on your Apple devices. BeBlue does not send your hydration history or profile information to servers operated by BeBlue, sell that information, or use it for advertising. Some optional features share selected information with Apple Health or your paired Apple Watch, as explained below.
@@ -39,7 +41,7 @@ You can contact us at the address below with questions or requests about your pr
 ## 9. Contact
 For questions about this Privacy Policy or BeBlue's privacy practices, contact:
 
-**Email:** [beblue.app@icloud.com](mailto:beblue.app@icloud.com)
+**Email:** beblue.app@icloud.com
 
 If you email us, we receive your email address and the information in your message so we can respond. Your message is handled by the email service used to deliver it.
 
